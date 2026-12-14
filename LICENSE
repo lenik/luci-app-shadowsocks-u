@@ -1,0 +1,7 @@
+GNU GENERAL PUBLIC LICENSE
+Version 2, June 1991
+
+This package is a derivative of OpenWrt luci-app-shadowsocks-libev
+(GPL-2.0-or-later). See https://github.com/openwrt/luci
+
+Full GPL-2.0 text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt

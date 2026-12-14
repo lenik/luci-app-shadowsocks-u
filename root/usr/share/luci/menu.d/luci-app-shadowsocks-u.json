@@ -1,0 +1,39 @@
+{
+	"admin/services/shadowsocks-u": {
+		"title": "Shadowsocks-u",
+		"order": 58,
+		"action": {
+			"type": "firstchild"
+		},
+		"depends": {
+			"acl": [ "luci-app-shadowsocks-u" ]
+		}
+	},
+
+	"admin/services/shadowsocks-u/instances": {
+		"title": "Local Instances",
+		"order": 10,
+		"action": {
+			"type": "view",
+			"path": "shadowsocks-u/instances"
+		}
+	},
+
+	"admin/services/shadowsocks-u/servers": {
+		"title": "Remote Servers",
+		"order": 20,
+		"action": {
+			"type": "view",
+			"path": "shadowsocks-u/servers"
+		}
+	},
+
+	"admin/services/shadowsocks-u/rules": {
+		"title": "Redir Rules",
+		"order": 30,
+		"action": {
+			"type": "view",
+			"path": "shadowsocks-u/rules"
+		}
+	}
+}
